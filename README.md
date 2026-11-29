@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header-liquid-glass.svg" width="100%" alt="Mojammel Nurbab — Founder and Owner of RINVO TECH. Full-stack developer with 12+ years of experience. Liquid-glass artwork with a floating code orb, soft highlights and gentle motion." />
+  <img src="./assets/header-founder-portrait.svg" width="100%" alt="Mojammel Nurbab — Founder and Owner of RINVO TECH. Full-stack developer with 12+ years of experience. Graphite sketch portrait in an animated liquid-glass frame with soft highlights and gentle motion." />
 </p>
 
 <p align="center">
