@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Mojammel Nurbab — Founder and Owner of RINVO TECH. Full-stack developer with 12+ years of experience, building mobile apps, web platforms and backend systems." />
+  <img src="./assets/header.svg" width="100%" alt="Mojammel Nurbab — Founder and Owner of RINVO TECH. Full-stack developer with 12+ years of experience. Liquid-glass artwork with a floating code orb, soft highlights and gentle motion." />
 </p>
 
 <p align="center">
-  <a href="https://rinvotech.in/"><img src="https://img.shields.io/badge/RINVO_TECH-Visit_Website-48e5c2?style=for-the-badge&amp;labelColor=0a1628" alt="Visit RINVO TECH" /></a>
-  <a href="https://www.linkedin.com/in/mr-mojammel-ali/"><img src="https://img.shields.io/badge/LinkedIn-Let%27s_Connect-66b8ff?style=for-the-badge&amp;labelColor=0a1628" alt="Connect on LinkedIn" /></a>
-  <a href="https://rinvotech.in/#contact"><img src="https://img.shields.io/badge/Have_an_Idea%3F-Let%27s_Build-e9c985?style=for-the-badge&amp;labelColor=0a1628" alt="Discuss your project with RINVO TECH" /></a>
+  <a href="https://rinvotech.in/"><img src="./assets/website.svg" width="32%" alt="RINVO TECH — Explore the studio" /></a>
+  <a href="https://www.linkedin.com/in/mr-mojammel-ali/"><img src="./assets/linkedin.svg" width="32%" alt="LinkedIn — Let's connect" /></a>
+  <a href="https://rinvotech.in/#contact"><img src="./assets/contact.svg" width="32%" alt="Start a project — Bring your idea" /></a>
 </p>
 
 ### Great software starts with understanding the problem.
@@ -17,6 +17,9 @@ My work spans mobile applications, web platforms, APIs and backend systems. I ca
 ---
 
 ### 01 / What I build
+
+<img src="./assets/capabilities.svg" width="100%" alt="Mobile experiences with Flutter and Dart. Web platforms with React and Next.js. Backend systems with Laravel, MySQL and Redis." />
+
 
 - **Mobile experiences** — Flutter applications with clear navigation, responsive interfaces and connected services.
 - **Web platforms** — business applications, customer portals, administration dashboards and SaaS products.
@@ -35,7 +38,7 @@ My work spans mobile applications, web platforms, APIs and backend systems. I ca
 **Cloud & delivery**  
 <img src="https://img.shields.io/badge/Google_Cloud-0a1628?style=flat-square&amp;logo=googlecloud&amp;logoColor=80b3ff" alt="Google Cloud" /> <img src="https://img.shields.io/badge/Firebase-0a1628?style=flat-square&amp;logo=firebase&amp;logoColor=ffca28" alt="Firebase" /> <img src="https://img.shields.io/badge/Docker-0a1628?style=flat-square&amp;logo=docker&amp;logoColor=54c5f8" alt="Docker" /> <img src="https://img.shields.io/badge/Git-0a1628?style=flat-square&amp;logo=git&amp;logoColor=ff8a70" alt="Git" />
 
-### 03 / How I approach a product
+### 03 / From the first idea to the next release
 
 **Understand → Design → Engineer → Ship → Improve**
 

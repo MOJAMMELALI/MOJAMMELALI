@@ -1,18 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
-<title id="title">Mojammel Nurbab — Founder and Owner, RINVO TECH</title><desc id="desc">Full-stack developer with 12+ years of experience. From ambitious ideas to scalable digital products.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a1628"/><stop offset="1" stop-color="#07101c"/></linearGradient><linearGradient id="accent"><stop stop-color="#48e5c2"/><stop offset="1" stop-color="#66b8ff"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8ca6c6" stroke-opacity=".055"/></pattern></defs>
-<rect width="1200" height="440" rx="24" fill="url(#bg)"/><rect width="1200" height="440" rx="24" fill="url(#grid)"/>
-<rect x="48" y="46" width="5" height="26" rx="2" fill="#48e5c2"/><text x="68" y="66" fill="#b6cadf" font-family="Segoe UI,Arial,sans-serif" font-size="16" letter-spacing="4">RINVO TECH / FOUNDER &amp; OWNER</text>
-<text x="48" y="151" fill="#f3f7ff" font-family="Segoe UI,Arial,sans-serif" font-size="64" font-weight="700" letter-spacing="-2">Mojammel Nurbab<tspan fill="#48e5c2">.</tspan></text>
-<text x="50" y="198" fill="#9cb4ce" font-family="Segoe UI,Arial,sans-serif" font-size="23">Turning ambitious ideas into products that scale.</text>
-<path d="M50 235H704" stroke="#203249"/>
-<text x="50" y="283" fill="#e4edf9" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="600">Full-stack engineering. Product-first thinking.</text>
-<text x="50" y="320" fill="#91a9c3" font-family="Segoe UI,Arial,sans-serif" font-size="18">MOBILE APPS  /  WEB PLATFORMS  /  BACKEND SYSTEMS</text>
-<rect x="50" y="363" width="178" height="34" rx="17" fill="#102d32" stroke="#27574f"/><text x="139" y="386" text-anchor="middle" fill="#68e8ca" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">12+ YEARS OF BUILDING</text>
-<text x="250" y="386" fill="#8fa8c2" font-family="Segoe UI,Arial,sans-serif" font-size="16">rinvotech.in</text>
-<g transform="translate(815 106)"><path d="M20 110H70M180 110H230M125 5V55M125 165V215" stroke="#28445b" stroke-width="2"/><path d="M20 110V35H80M230 110V185H170" fill="none" stroke="#28445b" stroke-width="2"/><rect x="57" y="42" width="136" height="136" rx="30" fill="#0b1f30" stroke="#35566e"/><rect x="69" y="54" width="112" height="112" rx="22" fill="none" stroke="#163748"/>
-<path d="M99 91L80 110L99 129M151 91L170 110L151 129M136 83L114 137" fill="none" stroke="url(#accent)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-<g fill="#48e5c2"><circle cx="20" cy="110" r="5"/><circle cx="230" cy="110" r="5"/><circle cx="125" cy="5" r="5"/><circle cx="125" cy="215" r="5"/></g>
-<text x="125" y="265" text-anchor="middle" fill="#6589a4" font-family="Consolas,monospace" font-size="14" letter-spacing="3">IDEA → BUILD → SCALE</text></g>
-<path d="M26 438H1174" stroke="url(#accent)" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="title desc">
+<title id="title">Mojammel Nurbab · RINVO TECH</title><desc id="desc">Founder and Owner. Full-stack developer. 12+ years turning ideas into mobile apps, web platforms and scalable systems. Animated liquid-glass artwork.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#070e1d"/><stop offset=".55" stop-color="#0b1930"/><stop offset="1" stop-color="#081522"/></linearGradient>
+<linearGradient id="glass" x2=".9" y2="1"><stop stop-color="#d4edff" stop-opacity=".13"/><stop offset=".4" stop-color="#c4eaff" stop-opacity=".025"/><stop offset="1" stop-color="#67e8d0" stop-opacity=".065"/></linearGradient>
+<linearGradient id="edge" x2="1" y2="1"><stop stop-color="#e9faff" stop-opacity=".65"/><stop offset=".35" stop-color="#b4e5ff" stop-opacity=".07"/><stop offset=".7" stop-color="#6adac8" stop-opacity=".18"/><stop offset="1" stop-color="#e9faff" stop-opacity=".45"/></linearGradient>
+<linearGradient id="mint"><stop stop-color="#79f1d4"/><stop offset="1" stop-color="#91bdff"/></linearGradient>
+<linearGradient id="shine"><stop stop-color="white" stop-opacity="0"/><stop offset=".5" stop-color="white" stop-opacity=".13"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+<radialGradient id="sphere" cx=".3" cy=".2" r=".9"><stop stop-color="#d6f9ff" stop-opacity=".65"/><stop offset=".22" stop-color="#6ea6e5" stop-opacity=".18"/><stop offset=".58" stop-color="#132841" stop-opacity=".4"/><stop offset=".85" stop-color="#66e8d0" stop-opacity=".3"/><stop offset="1" stop-color="#d4fcff" stop-opacity=".8"/></radialGradient>
+<radialGradient id="light"><stop stop-color="white" stop-opacity=".85"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="48"/></filter>
+<filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
+<clipPath id="clip"><rect x="22" y="22" width="1156" height="496" rx="28"/></clipPath>
+</defs><style>
+.float{animation:float 9s ease-in-out infinite}.float2{animation:float 12s ease-in-out infinite reverse}.turn{transform-origin:947px 226px;animation:turn 28s linear infinite}.sheen{animation:sheen 10s ease-in-out infinite}.flow{stroke-dasharray:10 25;animation:flow 5s linear infinite}.breathe{animation:breathe 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}@keyframes turn{to{transform:rotate(360deg)}}@keyframes sheen{0%,20%{transform:translateX(-950px)}70%,100%{transform:translateX(1150px)}}@keyframes flow{to{stroke-dashoffset:-140}}@keyframes breathe{0%,100%{opacity:.4}50%{opacity:.95}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="540" rx="32" fill="url(#bg)"/>
+<g clip-path="url(#clip)">
+<g filter="url(#blur)" opacity=".45"><ellipse class="float" cx="990" cy="150" rx="150" ry="120" fill="#497cd6"/><ellipse class="float2" cx="760" cy="430" rx="180" ry="90" fill="#08776d"/><ellipse cx="130" cy="20" rx="200" ry="70" fill="#375b8b"/></g>
+<rect x="23" y="23" width="1154" height="494" rx="27" fill="url(#glass)"/>
+<path d="M55 24H1145" stroke="#d6f6ff" stroke-opacity=".24"/>
+<path d="M790 70V460" stroke="#d8eeff" stroke-opacity=".08"/>
+<rect class="sheen" x="0" y="0" width="180" height="560" fill="url(#shine)" transform="skewX(-20)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<rect x="56" y="58" width="37" height="37" rx="11" fill="#c9f5ff" fill-opacity=".08" stroke="#c9f5ff" stroke-opacity=".25"/><path d="M66 83V69H73Q82 69 80 75Q79 78 72 77L81 84" fill="none" stroke="#93efd9" stroke-width="2"/>
+<text x="106" y="82" font-size="17" letter-spacing="3" fill="#e7f1fc" font-weight="600">RINVO TECH</text><text x="57" y="127" font-size="12" letter-spacing="3" fill="#a9bfd6">FOUNDER &amp; OWNER / FULL-STACK DEVELOPER</text>
+<text x="53" y="202" font-size="61" letter-spacing="-2.6" fill="#f3f8ff" font-weight="700">Mojammel Nurbab<tspan fill="#8bf0d4">.</tspan></text>
+<text x="56" y="249" font-size="27" fill="#c5d9ed">Ideas into products. Built to scale.</text>
+<text x="57" y="294" font-size="18" fill="#a2bad2">Thoughtful interfaces. Reliable systems.</text>
+<text x="57" y="322" font-size="18" fill="#a2bad2">Engineering for the entire product journey.</text>
+<rect x="56" y="359" width="205" height="42" rx="21" fill="#7bedce" fill-opacity=".09" stroke="#9cf2dd" stroke-opacity=".28"/>
+<circle cx="76" cy="380" r="4" fill="#8bf0d4"/><text x="91" y="386" font-size="14" fill="#c3f4e7" font-weight="600">12+ years of experience</text>
+<text x="56" y="474" font-size="13" letter-spacing="2.3" fill="#b1c8df">MOBILE · WEB · BACKEND · REAL-TIME</text>
+<text x="1118" y="474" text-anchor="end" font-size="14" letter-spacing="1" fill="#9fbed7">rinvotech.in ↗</text>
+</g>
+<g class="float">
+<ellipse cx="947" cy="362" rx="105" ry="12" fill="#000a16" opacity=".35" filter="url(#soft)"/>
+<circle cx="947" cy="226" r="115" fill="url(#sphere)" stroke="url(#edge)" stroke-width="1.5"/>
+<circle cx="947" cy="226" r="100" fill="none" stroke="#e0fbff" stroke-opacity=".08"/>
+<g class="turn"><ellipse cx="947" cy="226" rx="146" ry="45" transform="rotate(-32 947 226)" fill="none" stroke="url(#mint)" stroke-width="1.5" opacity=".6"/><circle cx="1071" cy="152" r="5" fill="#bdf6ff"/></g>
+<path d="M872 186Q890 119 964 126" fill="none" stroke="#ecffff" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="900" cy="153" rx="38" ry="15" transform="rotate(-36 900 153)" fill="url(#light)" opacity=".45"/>
+<path d="M917 204L894 226L917 248M977 204L1000 226L977 248M960 194L936 258" fill="none" stroke="#dcfff9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="851" y="330" width="192" height="39" rx="14" fill="#adcaff" fill-opacity=".07" stroke="#d0f1ff" stroke-opacity=".24"/><text x="947" y="355" text-anchor="middle" font-family="Consolas,monospace" font-size="12" letter-spacing="2" fill="#c6e5f4">DESIGN. BUILD. EVOLVE.</text>
+</g>
+<g class="float2"><rect x="1082" y="100" width="41" height="41" rx="13" fill="url(#glass)" stroke="url(#edge)"/><path d="M1094 120H1111M1102 112V129" stroke="#b7ece4" stroke-width="1.5"/></g>
+<circle class="breathe" cx="827" cy="299" r="4" fill="#9be9df"/>
+</g>
+<rect x="22.5" y="22.5" width="1155" height="495" rx="28" fill="none" stroke="url(#edge)"/>
 </svg>
