@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">Mojammel Nurbab — Founder and Owner, RINVO TECH</title><desc id="desc">Full-stack developer with 12+ years of experience. From ambitious ideas to scalable digital products.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a1628"/><stop offset="1" stop-color="#07101c"/></linearGradient><linearGradient id="accent"><stop stop-color="#48e5c2"/><stop offset="1" stop-color="#66b8ff"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8ca6c6" stroke-opacity=".055"/></pattern></defs>
+<rect width="1200" height="440" rx="24" fill="url(#bg)"/><rect width="1200" height="440" rx="24" fill="url(#grid)"/>
+<rect x="48" y="46" width="5" height="26" rx="2" fill="#48e5c2"/><text x="68" y="66" fill="#b6cadf" font-family="Segoe UI,Arial,sans-serif" font-size="16" letter-spacing="4">RINVO TECH / FOUNDER &amp; OWNER</text>
+<text x="48" y="151" fill="#f3f7ff" font-family="Segoe UI,Arial,sans-serif" font-size="64" font-weight="700" letter-spacing="-2">Mojammel Nurbab<tspan fill="#48e5c2">.</tspan></text>
+<text x="50" y="198" fill="#9cb4ce" font-family="Segoe UI,Arial,sans-serif" font-size="23">Turning ambitious ideas into products that scale.</text>
+<path d="M50 235H704" stroke="#203249"/>
+<text x="50" y="283" fill="#e4edf9" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="600">Full-stack engineering. Product-first thinking.</text>
+<text x="50" y="320" fill="#91a9c3" font-family="Segoe UI,Arial,sans-serif" font-size="18">MOBILE APPS  /  WEB PLATFORMS  /  BACKEND SYSTEMS</text>
+<rect x="50" y="363" width="178" height="34" rx="17" fill="#102d32" stroke="#27574f"/><text x="139" y="386" text-anchor="middle" fill="#68e8ca" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">12+ YEARS OF BUILDING</text>
+<text x="250" y="386" fill="#8fa8c2" font-family="Segoe UI,Arial,sans-serif" font-size="16">rinvotech.in</text>
+<g transform="translate(815 106)"><path d="M20 110H70M180 110H230M125 5V55M125 165V215" stroke="#28445b" stroke-width="2"/><path d="M20 110V35H80M230 110V185H170" fill="none" stroke="#28445b" stroke-width="2"/><rect x="57" y="42" width="136" height="136" rx="30" fill="#0b1f30" stroke="#35566e"/><rect x="69" y="54" width="112" height="112" rx="22" fill="none" stroke="#163748"/>
+<path d="M99 91L80 110L99 129M151 91L170 110L151 129M136 83L114 137" fill="none" stroke="url(#accent)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#48e5c2"><circle cx="20" cy="110" r="5"/><circle cx="230" cy="110" r="5"/><circle cx="125" cy="5" r="5"/><circle cx="125" cy="215" r="5"/></g>
+<text x="125" y="265" text-anchor="middle" fill="#6589a4" font-family="Consolas,monospace" font-size="14" letter-spacing="3">IDEA → BUILD → SCALE</text></g>
+<path d="M26 438H1174" stroke="url(#accent)" stroke-width="3"/>
+</svg>
